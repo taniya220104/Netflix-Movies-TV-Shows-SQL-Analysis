@@ -83,12 +83,11 @@ Through this project, I gained practical experience in:
 
 ## 📁 Repository Structure
 
-```text
-Netflix-SQL-Data-Analysis/
+Netflix-Movies-TV-Shows-SQL-Analysis/
 │
 ├── Solutions.sql
-└── README.md
-```
+├── README.md
+└── d93efefc-972e-4000-a0b7-6f60572b8c08.webp
 
 ## 🚀 How to Explore This Project
 
