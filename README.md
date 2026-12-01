@@ -1,5 +1,9 @@
 # 🎬 Netflix Movies & TV Shows Data Analysis using SQL
 
+<p align="center">
+  <img src="d93efefc-972e-4000-a0b7-6f60572b8c08.webp" width="100%" alt="Netflix SQL Project Banner">
+</p>
+
 **Turning Netflix content data into meaningful business insights with SQL!**
 
 ## 📌 Project Overview
