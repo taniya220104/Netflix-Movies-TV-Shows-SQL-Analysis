@@ -1,7 +1,7 @@
 # 🎬 Netflix Movies & TV Shows Data Analysis using SQL
 
 **Turning Netflix content data into meaningful business insights with SQL!**
-https://chatgpt.com/s/m_6b0f0b6226548191bf7c74afdc8ec4e7
+
 ## 📌 Project Overview
 
 What makes Netflix's content library so interesting? Which countries contribute the most content? What types of shows dominate the platform? Which actors appear most frequently?
